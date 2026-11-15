@@ -1,11 +1,25 @@
-# ig follower bot
+# kushal.chat
 
-grows instagram followers with follow/unfollow + likes on target niches. proxy support obviously.
+Personal website for Kushal Singh, built with a small custom static-site generator using Python, Jinja2, Mistune, and Tailwind CSS.
 
-## usage
+## Dependencies
 
-1. grab the exe from releases
-2. account + target hashtags in config
-3. run, watch the count
+```bash
+pnpm install
+uv sync
+```
 
-delays are randomized so it looks human. gained 2k real followers in a month
+## Development
+
+```bash
+uv run python src/build.py --output dist
+pnpm dev
+```
+
+## Production
+
+```bash
+pnpm build
+```
+
+The production site is intended to deploy on Vercel with `dist/` as the static output directory.

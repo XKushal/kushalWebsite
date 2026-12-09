@@ -4,6 +4,8 @@ Personal website for Kushal Singh, built with a small custom static-site generat
 
 ## Dependencies
 
+Use Python 3.11.5 or newer and pnpm 11.25.0. The Python minimum ensures the patched Soup Sieve dependency can be installed on every supported interpreter.
+
 ```bash
 pnpm install
 uv sync
